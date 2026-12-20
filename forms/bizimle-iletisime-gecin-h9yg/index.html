@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bizimle İletişime Geçin — Orar TR Form</title>
+  <meta name="description" content="7/24 Saat Yazabilirsiniz" />
+  <link rel="canonical" href="https://talepler.orar.tr/forms/bizimle-iletisime-gecin-h9yg/" />
+  <meta property="og:title" content="Bizimle İletişime Geçin — Orar TR Form" />
+  <meta property="og:description" content="7/24 Saat Yazabilirsiniz" />
+  <meta property="og:url" content="https://talepler.orar.tr/forms/bizimle-iletisime-gecin-h9yg/" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #C81E24;
+      --primary-dark: #C81E24;
+      --primary-soft: color-mix(in srgb, #C81E24 14%, transparent);
+      --bg: #F7F8FC;
+      --card: #FFFFFF;
+      --input-bg: #FCFCFE;
+      --text: #16181F;
+      --muted: #5B6170;
+      --border: #E4E6EE;
+      --img-bg: #F3F4F6;
+      --shadow: 0 3px 14px rgba(22, 24, 31, 0.05);
+      --success: #15803D;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      padding: 12px 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 2px 10px rgba(22, 24, 31, 0.04);
+    }
+    .brand-logo {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--text);
+    }
+    .brand-tag {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 6px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 18px rgba(22, 24, 31, 0.05);
+    }
+    .category-chip {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 24px;
+      line-height: 1.25;
+      margin: 0 0 10px;
+    }
+    .desc {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(22, 24, 31, 0.03);
+    }
+    .q-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      margin: 0 0 4px;
+    }
+    .req { color: var(--primary); margin-left: 3px; }
+    .q-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    input[type="text"], input[type="email"], input[type="tel"], textarea, select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--text);
+      background: var(--input-bg);
+      outline: none;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-soft);
+      background: var(--card);
+    }
+    textarea { min-height: 108px; resize: vertical; }
+    .option-list { display: flex; flex-direction: column; gap: 10px; }
+    .option-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background .15s, border-color .15s;
+    }
+    .option-item:hover { background: var(--primary-soft); border-color: #f3b5b7; }
+    .option-item input { accent-color: var(--primary); width: 18px; height: 18px; margin: 0; }
+    .stars { display: flex; gap: 8px; }
+    .star-btn {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #FCFCFE;
+      font-size: 24px;
+      cursor: pointer;
+      color: #CBD5E1;
+      transition: all .15s;
+    }
+    .star-btn.active {
+      color: #F59E0B;
+      border-color: #F59E0B;
+      background: #FFFBEB;
+    }
+    .yn-group { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .yn-btn {
+      padding: 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      background: #FCFCFE;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .yn-btn.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(200, 30, 36, 0.25);
+      transition: opacity .15s, transform .1s;
+    }
+    .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .submit-btn:active { transform: scale(0.99); }
+    .error-box {
+      display: none;
+      background: #FEE2E2;
+      color: #7F1D1D;
+      border: 1px solid #FCA5A5;
+      padding: 12px 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .success-card {
+      display: none;
+      text-align: center;
+      padding: 36px 24px;
+    }
+    .success-icon {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: #DCFCE7;
+      color: var(--success);
+      font-size: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 560px) { .grid-2 { grid-template-columns: 1fr; } }
+    .header-banner-wrap {
+      width: 100%;
+      background: var(--img-bg);
+      border-radius: 12px;
+      margin-bottom: 14px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .header-banner {
+      width: 100%;
+      height: auto;
+      max-height: 460px;
+      object-fit: contain;
+      display: block;
+    }
+    .action-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .action-link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid var(--primary);
+      border-radius: 12px;
+      color: var(--primary);
+      background: var(--card);
+      text-decoration: none;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 14.5px;
+      transition: background .15s, color .15s;
+    }
+    .action-link-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .upload-zone {
+      border: 2px dashed var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--input-bg);
+      transition: border-color .15s, background .15s;
+    }
+    .upload-zone:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .upload-preview {
+      max-width: 100%;
+      width: 100%;
+      height: auto;
+      max-height: 420px;
+      border-radius: 12px;
+      margin-top: 10px;
+      display: none;
+      object-fit: contain;
+      background: var(--img-bg);
+    }
+    .remove-img-btn {
+      margin-top: 8px;
+      padding: 6px 12px;
+      border: 1px solid #FCA5A5;
+      background: #FEE2E2;
+      color: #7F1D1D;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand-bar">
+      <img src="data:image/jpeg;base64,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" alt="Orar TR Logo" class="brand-logo" />
+      <div>
+        <div class="brand-name">Orar TR Form</div>
+        <div class="brand-tag">Dijital Dünyada Güçlü Adım</div>
+      </div>
+    </div>
+
+    <div id="form-wrapper">
+      <div class="hero-card">
+        
+        <span class="category-chip">İletişim Formu</span>
+        <h1>Bizimle İletişime Geçin</h1>
+        <p class="desc">7/24 Saat Yazabilirsiniz</p>
+        
+      </div>
+
+      <div id="error-box" class="error-box"></div>
+
+      <form id="orar-form" novalidate>
+        <div id="respondent-card" class="card" style="display:none;">
+          <p class="q-title">İletişim Bilgileriniz <span style="font-weight:400;color:var(--muted);font-size:13px;">(Opsiyonel)</span></p>
+          <div class="grid-2" style="margin-top:10px;">
+            <input type="text" id="resp-name" placeholder="Adınız Soyadınız" maxlength="120" />
+            <input type="email" id="resp-email" placeholder="ornek@eposta.com" maxlength="160" />
+          </div>
+        </div>
+        <div id="questions-container"></div>
+        <button type="submit" id="submit-btn" class="submit-btn">Gönder</button>
+      </form>
+      
+    </div>
+
+    <div id="success-card" class="card success-card">
+      <div class="success-icon">✓</div>
+      <h2 style="font-family:'Plus Jakarta Sans',sans-serif;margin:0 0 8px;">Teşekkürler!</h2>
+      <p style="color:var(--muted);line-height:1.6;margin:0;">Form başarılı bir şekilde alındı. En kısa sürede sizinle iletişime geçeceğiz.</p>
+      
+    </div>
+
+    <footer>Orar TR Form • <a href="https://orar.tr" style="color:inherit;text-decoration:none;font-weight:600;">https://orar.tr</a></footer>
+  </div>
+
+  <script>
+    const FORM_CONFIG = {
+      formId: "bizimle-iletisime-gecin-h9yg",
+      ownerUid: "A5kTLKbTnuNCEyYRahN0eFRhke92",
+      formTitle: "Bizimle İletişime Geçin",
+      submitButtonText: "Gönder",
+      collectInfo: true,
+      commitUrl: "https://firestore.googleapis.com/v1/projects/project-ef677361-01c6-488a-a93/databases/ai-studio-android-orartrfo-d9487505-717b-43c8-a42f-7192036f352c/documents:commit",
+      docPrefix: "projects/project-ef677361-01c6-488a-a93/databases/ai-studio-android-orartrfo-d9487505-717b-43c8-a42f-7192036f352c/documents/forms/bizimle-iletisime-gecin-h9yg/responses/",
+      questions: [{"id":"q_356edec0","type":"PHONE","title":"Telefon","description":"","required":true,"options":[]},{"id":"q_eba40b12","type":"LONG_TEXT","title":"Mesajınız","description":"","required":true,"options":[]}]
+    };
+
+    const answersState = {};
+    const container = document.getElementById("questions-container");
+    if (FORM_CONFIG.collectInfo) {
+      document.getElementById("respondent-card").style.display = "block";
+    }
+
+    FORM_CONFIG.questions.forEach((q, idx) => {
+      const card = document.createElement("div");
+      card.className = "card";
+      const reqMark = q.required ? '<span class="req">*</span>' : '';
+      const descHtml = q.description ? '<p class="q-desc">' + escapeHtml(q.description) + '</p>' : '<div style="height:10px;"></div>';
+      card.innerHTML = '<p class="q-title">' + (idx + 1) + '. ' + escapeHtml(q.title) + reqMark + '</p>' + descHtml;
+
+      const mount = document.createElement("div");
+      if (q.type === "SHORT_TEXT" || q.type === "EMAIL" || q.type === "PHONE") {
+        const input = document.createElement("input");
+        input.type = q.type === "EMAIL" ? "email" : (q.type === "PHONE" ? "tel" : "text");
+        input.placeholder = q.type === "EMAIL" ? "ornek@eposta.com" : (q.type === "PHONE" ? "05XX XXX XX XX" : "Yanıtınızı yazın...");
+        input.addEventListener("input", () => answersState[q.id] = input.value);
+        mount.appendChild(input);
+      } else if (q.type === "LONG_TEXT") {
+        const ta = document.createElement("textarea");
+        ta.placeholder = "Detaylı yanıtınızı yazın...";
+        ta.addEventListener("input", () => answersState[q.id] = ta.value);
+        mount.appendChild(ta);
+      } else if (q.type === "SINGLE_CHOICE") {
+        const list = document.createElement("div");
+        list.className = "option-list";
+        (q.options || []).forEach(opt => {
+          const label = document.createElement("label");
+          label.className = "option-item";
+          const radio = document.createElement("input");
+          radio.type = "radio";
+          radio.name = q.id;
+          radio.value = opt;
+          radio.addEventListener("change", () => answersState[q.id] = opt);
+          const span = document.createElement("span");
+          span.textContent = opt;
+          label.appendChild(radio);
+          label.appendChild(span);
+          list.appendChild(label);
+        });
+        mount.appendChild(list);
+      } else if (q.type === "MULTIPLE_CHOICE") {
+        const list = document.createElement("div");
+        list.className = "option-list";
+        const selected = new Set();
+        (q.options || []).forEach(opt => {
+          const label = document.createElement("label");
+          label.className = "option-item";
+          const cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.value = opt;
+          cb.addEventListener("change", () => {
+            if (cb.checked) selected.add(opt); else selected.delete(opt);
+            answersState[q.id] = Array.from(selected).join(", ");
+          });
+          const span = document.createElement("span");
+          span.textContent = opt;
+          label.appendChild(cb);
+          label.appendChild(span);
+          list.appendChild(label);
+        });
+        mount.appendChild(list);
+      } else if (q.type === "DROPDOWN") {
+        const sel = document.createElement("select");
+        const ph = document.createElement("option");
+        ph.value = "";
+        ph.textContent = "Lütfen seçin...";
+        sel.appendChild(ph);
+        (q.options || []).forEach(opt => {
+          const o = document.createElement("option");
+          o.value = opt;
+          o.textContent = opt;
+          sel.appendChild(o);
+        });
+        sel.addEventListener("change", () => answersState[q.id] = sel.value);
+        mount.appendChild(sel);
+      } else if (q.type === "RATING") {
+        const row = document.createElement("div");
+        row.className = "stars";
+        const btns = [];
+        for (let s = 1; s <= 5; s++) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "star-btn";
+          b.textContent = "★";
+          b.addEventListener("click", () => {
+            answersState[q.id] = String(s);
+            btns.forEach((btn, idx2) => btn.classList.toggle("active", idx2 < s));
+          });
+          btns.push(b);
+          row.appendChild(b);
+        }
+        mount.appendChild(row);
+      } else if (q.type === "YES_NO") {
+        const grp = document.createElement("div");
+        grp.className = "yn-group";
+        ["Evet", "Hayır"].forEach(val => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "yn-btn";
+          b.textContent = val;
+          b.addEventListener("click", () => {
+            answersState[q.id] = val;
+            Array.from(grp.children).forEach(el => el.classList.remove("active"));
+            b.classList.add("active");
+          });
+          grp.appendChild(b);
+        });
+        mount.appendChild(grp);
+      } else if (q.type === "IMAGE_UPLOAD") {
+        const zone = document.createElement("label");
+        zone.className = "upload-zone";
+        zone.style.display = "block";
+        const fileInput = document.createElement("input");
+        fileInput.type = "file";
+        fileInput.accept = "image/*";
+        fileInput.style.display = "none";
+        const helperText = document.createElement("div");
+        helperText.style.fontSize = "13.5px";
+        helperText.style.color = "var(--muted)";
+        helperText.textContent = "📷 Resim seçmek için dokunun (otomatik küçültülür)";
+        const preview = document.createElement("img");
+        preview.className = "upload-preview";
+        const removeBtn = document.createElement("button");
+        removeBtn.type = "button";
+        removeBtn.className = "remove-img-btn";
+        removeBtn.textContent = "Resmi Kaldır";
+
+        fileInput.addEventListener("change", () => {
+          const file = fileInput.files && fileInput.files[0];
+          if (!file) return;
+          helperText.textContent = "Görsel hazırlanıyor...";
+          const reader = new FileReader();
+          reader.onerror = () => {
+            showError("Görsel dosyası okunamadı. Lütfen başka bir resim seçin.");
+            helperText.textContent = "📷 Resim seçmek için dokunun";
+          };
+          reader.onload = (ev) => {
+            const img = new Image();
+            img.onerror = () => {
+              showError("Bu görsel biçimi tarayıcıda açılamadı. Lütfen JPEG veya PNG seçin.");
+              helperText.textContent = "📷 Resim seçmek için dokunun";
+            };
+            img.onload = () => {
+              const attempts = [
+                { maxDim: 720, quality: 0.65 },
+                { maxDim: 560, quality: 0.55 },
+                { maxDim: 440, quality: 0.45 },
+                { maxDim: 340, quality: 0.35 }
+              ];
+              let dataUrl = "";
+              for (const cfg of attempts) {
+                let w = img.width, h = img.height;
+                if (Math.max(w, h) > cfg.maxDim) {
+                  const ratio = cfg.maxDim / Math.max(w, h);
+                  w = Math.max(1, Math.round(w * ratio));
+                  h = Math.max(1, Math.round(h * ratio));
+                }
+                const canvas = document.createElement("canvas");
+                canvas.width = w;
+                canvas.height = h;
+                canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+                dataUrl = canvas.toDataURL("image/jpeg", cfg.quality);
+                if (dataUrl.length <= 220000) break;
+              }
+              if (!dataUrl || dataUrl.length > 235000) {
+                showError("Seçilen görsel çok büyük. Lütfen daha küçük bir resim seçin.");
+                helperText.textContent = "📷 Resim seçmek için dokunun";
+                return;
+              }
+              answersState[q.id] = dataUrl;
+              preview.src = dataUrl;
+              preview.style.display = "inline-block";
+              removeBtn.style.display = "inline-block";
+              helperText.textContent = "✓ Görsel eklendi (" + Math.round(dataUrl.length / 1024) + " KB)";
+            };
+            img.src = ev.target.result;
+          };
+          reader.readAsDataURL(file);
+        });
+
+        removeBtn.addEventListener("click", (ev) => {
+          ev.preventDefault();
+          ev.stopPropagation();
+          fileInput.value = "";
+          delete answersState[q.id];
+          preview.style.display = "none";
+          removeBtn.style.display = "none";
+          helperText.textContent = "📷 Resim seçmek için dokunun (otomatik küçültülür)";
+        });
+
+        zone.appendChild(fileInput);
+        zone.appendChild(helperText);
+        zone.appendChild(preview);
+        mount.appendChild(zone);
+        mount.appendChild(removeBtn);
+      }
+
+      card.appendChild(mount);
+      container.appendChild(card);
+    });
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showError(msg) {
+      const box = document.getElementById("error-box");
+      box.textContent = msg;
+      box.style.display = "block";
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    document.getElementById("orar-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      document.getElementById("error-box").style.display = "none";
+
+      for (const q of FORM_CONFIG.questions) {
+        if (q.required && !(answersState[q.id] || "").trim()) {
+          showError('Lütfen zorunlu soruyu yanıtlayın: "' + q.title + '"');
+          return;
+        }
+      }
+
+      const btn = document.getElementById("submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Gönderiliyor...";
+
+      const answerFields = {};
+      Object.entries(answersState).forEach(([k, v]) => {
+        const raw = String(v || "").trim();
+        const limit = raw.startsWith("data:image/") ? 240000 : 2000;
+        const trimmed = raw.slice(0, limit);
+        if (trimmed) answerFields[k.slice(0, 64)] = { stringValue: trimmed };
+      });
+
+      const docFields = {
+        formOwnerId: { stringValue: FORM_CONFIG.ownerUid },
+        formId: { stringValue: FORM_CONFIG.formId },
+        formTitle: { stringValue: FORM_CONFIG.formTitle.slice(0, 160) },
+        source: { stringValue: "WEB" },
+        answers: { mapValue: { fields: answerFields } }
+      };
+
+      const respName = (document.getElementById("resp-name")?.value || "").trim().slice(0, 120);
+      const respEmail = (document.getElementById("resp-email")?.value || "").trim().slice(0, 160);
+      if (respName) docFields.respondentName = { stringValue: respName };
+      if (respEmail) docFields.respondentEmail = { stringValue: respEmail };
+
+      const responseId = "r_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8);
+
+      try {
+        const res = await fetch(FORM_CONFIG.commitUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            writes: [{
+              update: {
+                name: FORM_CONFIG.docPrefix + responseId,
+                fields: docFields
+              },
+              updateTransforms: [{
+                fieldPath: "submittedAt",
+                setToServerValue: "REQUEST_TIME"
+              }],
+              currentDocument: { exists: false }
+            }]
+          })
+        });
+
+        if (!res.ok) {
+          throw new Error("Form şu anda kapalı olabilir veya gönderim reddedildi.");
+        }
+
+        document.getElementById("form-wrapper").style.display = "none";
+        document.getElementById("success-card").style.display = "block";
+      } catch (err) {
+        showError("Yanıtınız gönderilemedi: " + (err.message || "Bağlantı hatası."));
+        btn.disabled = false;
+        btn.textContent = FORM_CONFIG.submitButtonText || "Gönder";
+      }
+    });
+  </script>
+</body>
+</html>
